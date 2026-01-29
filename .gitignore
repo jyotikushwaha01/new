@@ -30,3 +30,7 @@ ENV/
 
 # Node (if any future JS tooling is added)
 node_modules/
+
+# Project secrets
+google-drive-mcp/credentials.json
+google-drive-mcp/token.json
